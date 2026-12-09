@@ -25,7 +25,7 @@ window.MERIAN_PUBLICATIONS = [
     journal: "",
     arxiv: "2612.11958",
     doi: "",
-    survey: false,
+    survey: true,
     kind: ""
   },
   {
