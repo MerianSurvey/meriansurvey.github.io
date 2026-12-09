@@ -20,6 +20,16 @@
 window.MERIAN_PUBLICATIONS = [
   {
     year: 2026,
+    title: "The Merian Survey: Photometric Redshifts for Star-forming Dwarf Galaxies",
+    authors: "Y. Luo, A. Leauthaud, Y. Li, Y. Pan, S. Danieli, et al.",
+    journal: "",
+    arxiv: "2612.11958",
+    doi: "",
+    survey: false,
+    kind: ""
+  },
+  {
+    year: 2026,
     title: "The Merian Survey: A Statistical Census of Bright Satellites of Sub-Milky Way-Mass Galaxies",
     authors: "L. S. Mandacarú Guerra, J. Li, Y. Pan, J. E. Greene, S. Danieli, et al.",
     journal: "",
